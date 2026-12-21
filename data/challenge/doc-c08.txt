@@ -1,0 +1,7 @@
+PAK MEDICOS
+Rcpt N0 55102   Dt 21/11/2026
+Panadol    2   60.00
+ORS        5  175.00
+Tota1      235.00
+Cash       500.00
+Change     265.00

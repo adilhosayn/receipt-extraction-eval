@@ -1,0 +1,13 @@
+{
+  "file": "data/challenge/doc-c07.txt",
+  "document_type": "invoice",
+  "vendor": "CloudCo Inc.",
+  "invoice_number": "INV-2026",
+  "date": "2026-12-01",
+  "currency": "USD",
+  "subtotal": 130.5,
+  "tax": 0.0,
+  "total": 130.5,
+  "warnings": [],
+  "needs_review": false
+}

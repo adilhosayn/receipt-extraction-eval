@@ -1,0 +1,9 @@
+FreshMart Express
+Receipt
+Txn 88213 · 2026-02-14 18:42
+Milk 1L            320.00
+Eggs 12            450.00
+Bread              180.00
+Total (incl. GST)  950.00
+GST included       138.03
+Card ****1123      950.00

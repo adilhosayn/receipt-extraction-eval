@@ -110,7 +110,7 @@ def to_html(split: str, summary: dict) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--split", default="dev", choices=["dev", "test"])
+    ap.add_argument("--split", default="dev", choices=["dev", "test", "challenge"])
     ap.add_argument("--extractor", default="rules", choices=["rules", "ollama"])
     ap.add_argument("--out", default=str(ROOT / "reports"))
     args = ap.parse_args()

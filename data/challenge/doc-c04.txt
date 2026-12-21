@@ -1,0 +1,12 @@
+Invoice
+Bill to: Ayesha Khan
+Vendor: Kohistan Solar Pvt Ltd
+Inv No: KS-0091
+Issue date: 5 Jan 2026
+Solar panel 550W       4   38,500.00   154,000.00
+Installation           1   15,000.00    15,000.00
+Sub Total                              169,000.00
+Sales Tax 17%                           28,730.00
+Total Amount                           197,730.00
+Advance received                        50,000.00
+Balance Due                            147,730.00

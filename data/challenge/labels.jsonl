@@ -1,0 +1,8 @@
+{"id": "doc-c01", "template": -1, "document_type": "receipt", "vendor": "SHAHEEN GENERAL STORE", "invoice_number": "4471", "date": "2026-03-12", "currency": "PKR", "subtotal": null, "tax": null, "total": 700.0}
+{"id": "doc-c02", "template": -1, "document_type": "invoice", "vendor": "Desert Rose Trading LLC", "invoice_number": "DR-2291", "date": "2026-04-03", "currency": "AED", "subtotal": 400.0, "tax": 20.0, "total": 420.0}
+{"id": "doc-c03", "template": -1, "document_type": "receipt", "vendor": "FreshMart Express", "invoice_number": "88213", "date": "2026-02-14", "currency": "PKR", "subtotal": null, "tax": 138.03, "total": 950.0}
+{"id": "doc-c04", "template": -1, "document_type": "invoice", "vendor": "Kohistan Solar Pvt Ltd", "invoice_number": "KS-0091", "date": "2026-01-05", "currency": "PKR", "subtotal": 169000.0, "tax": 28730.0, "total": 197730.0}
+{"id": "doc-c05", "template": -1, "document_type": "receipt", "vendor": "The Chai Spot", "invoice_number": "1029", "date": "2026-06-30", "currency": "PKR", "subtotal": null, "tax": null, "total": 450.0}
+{"id": "doc-c06", "template": -1, "document_type": "quotation", "vendor": "Metro Interiors", "invoice_number": null, "date": null, "currency": "PKR", "subtotal": null, "tax": null, "total": 185000.0}
+{"id": "doc-c07", "template": -1, "document_type": "invoice", "vendor": "CloudCo Inc.", "invoice_number": "INV-2026-0042", "date": "2026-12-01", "currency": "USD", "subtotal": 130.5, "tax": 0.0, "total": 130.5}
+{"id": "doc-c08", "template": -1, "document_type": "receipt", "vendor": "PAK MEDICOS", "invoice_number": "55102", "date": "2026-11-21", "currency": "PKR", "subtotal": null, "tax": null, "total": 235.0}

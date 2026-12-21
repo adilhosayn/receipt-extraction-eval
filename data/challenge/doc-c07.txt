@@ -1,0 +1,9 @@
+CloudCo Inc.
+Invoice INV-2026-0042
+Billing period: Nov 1, 2026 - Nov 30, 2026
+Invoice date: Dec 1, 2026
+Compute    $112.40
+Storage     $18.10
+Subtotal   $130.50
+Tax         $0.00
+Total      $130.50

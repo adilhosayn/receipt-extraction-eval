@@ -1,0 +1,9 @@
+Desert Rose Trading LLC
+INVOICE
+Invoice # DR-2291
+Date: 03/04/2026
+Consulting hours  10 x 45.00   450.00
+Discount                       -50.00
+Subtotal                       400.00
+VAT 5%                          20.00
+Total (AED)                    420.00
