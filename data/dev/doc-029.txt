@@ -1,0 +1,8 @@
+Invoice BILL-46079 | Hilltop Bakers
+Issued: 25.11.2025
+Screen repair               1 x 1,195.83  1,195.83
+Naan                        2 x 5,120.16  10,240.32
+Desk lamp                   3 x 5,028.55  15,085.65
+Subtotal ............ 26521.80
+VAT/GST ............. 0.00
+TOTAL DUE ........... PKR 26521.80

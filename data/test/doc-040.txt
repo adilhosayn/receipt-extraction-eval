@@ -1,0 +1,11 @@
+Margalla Cafe
+STRN 32-77-7113  Tel 042-1578688
+Receipt No RCPT-32611
+Date 06-Jun-2026
+HDMI cable                  2 x 4,005.20  8,010.40
+Items: 1
+Sub-total 8,010.40
+FBR POS fee 1.00
+Tax 1,361.77
+Total Rs. 9,372.17
+Cash 9,472.17

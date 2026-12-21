@@ -1,0 +1,10 @@
+Invoice RCPT/3105 | Margalla Cafe
+Issued: 22.04.2026
+Printer toner               4 x 6.84  27.36
+Naan                        4 x 65.19  260.76
+HDMI cable                  1 x 30.94  30.94
+Cake 2lb                    1 x 13.54  13.54
+USB-C cable                 2 x 74.52  149.04
+Subtotal ............ 481.64
+VAT/GST ............. 81.88
+TOTAL DUE ........... $ 563.52

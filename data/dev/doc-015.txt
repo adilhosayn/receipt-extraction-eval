@@ -1,0 +1,12 @@
+INVOICE
+From: Lahore Print House
+Bill To: Demo Customer, Islamabad
+Invoice Number RCPT/72719    Invoice Date 27-Apr-2026
+Description / Qty / Rate / Amount
+Chicken karahi              5 x 8,050.02  40,250.10
+Naan                        5 x 4,367.70  21,838.50
+Chicken karahi              3 x 801.08  2,403.24
+Notebook                    1 x 3,513.13  3,513.13
+Net amount: 68,004.97 PKR
+Tax: 11,560.84 PKR
+Amount Due: 79,565.81 PKR

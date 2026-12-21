@@ -1,0 +1,13 @@
+Saffron Kitchen
+STRN 32-77-3719  Tel 042-1914825
+Receipt No RCPT92337
+Date 05-Jul-2025
+Coffee beans 1kg            3 x 4,422.75  13,268.25
+Chicken karahi              5 x 457.83  2,289.15
+Mint lemonade               4 x 3,885.85  15,543.40
+Items: 3
+Sub-total 31,100.80
+FBR POS fee 1.00
+Tax 5,598.14
+Total PKR 36,698.94
+Cash 36,798.94

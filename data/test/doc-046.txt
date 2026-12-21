@@ -1,0 +1,12 @@
+INVOICE #RCPT38348
+Northwind Stationers
+Date of issue: 13/11/2026   Due date: 13/12/2026
+USB-C cable                 1 x 6,253.95  6,253.95
+Printer toner               5 x 1,037.98  5,189.90
+Cloud hosting (monthly)     5 x 6,002.47  30,012.35
+Chicken karahi              5 x 3,102.98  15,514.90
+Cloud hosting (monthly)     3 x 2,865.61  8,596.83
+Subtotal PKR65,567.93
+Tax PKR0.00
+Total PKR65,567.93
+Previous balance PKR4,670.05

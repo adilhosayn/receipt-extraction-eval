@@ -1,0 +1,10 @@
+INVOICE
+From: Gulberg Tech Repairs
+Bill To: Demo Customer, Islamabad
+Invoice Number INV-72019    Invoice Date 22-Mar-2025
+Description / Qty / Rate / Amount
+Cloud hosting (monthly)     2 x 7,190.56  14,381.12
+Chicken karahi              1 x 8,632.05  8,632.05
+Net amount: 23,013.17 PKR
+Tax: 0.00 PKR
+Amount Due: 23,013.17 PKR

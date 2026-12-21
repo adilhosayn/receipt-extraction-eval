@@ -1,0 +1,13 @@
+Margalla Cafe
+STRN 32-77-5804  Tel 042-3463859
+Receipt No INV49294
+Date 29-Aug-2026
+Notebook                    4 x 403.73  1,614.92
+Notebook                    1 x 4,237.82  4,237.82
+Printer toner               5 x 397.33  1,986.65
+Items: 3
+Sub-total 7,839.39
+FBR POS fee 1.00
+Tax 1,019.12
+Total Rs 8,858.51
+Cash 8,858.51

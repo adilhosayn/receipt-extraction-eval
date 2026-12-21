@@ -1,0 +1,10 @@
+Margalla Cafe
+lnvoice N0: RCPT57034
+Date: 2025-08-20
+Coffee beans 1kg            3 x 8,343.26  25,O29.78
+Screen repair               3 x 4,044.39  12,133.17
+HDMI cable                  2 x 1,489.77  2,979.54
+Mint lemonade               5 x 7,029.48  35,147.40
+Subtota1: 75,289.89
+Tax: 12,799.28
+T0TAL: Rs. 88,089.17

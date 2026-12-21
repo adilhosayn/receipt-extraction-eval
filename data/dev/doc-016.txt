@@ -1,0 +1,10 @@
+INVOICE
+From: Indus Hardware Co
+Bill To: Demo Customer, Islamabad
+Invoice Number INV/35803    Invoice Date 28-Mar-2026
+Description / Qty / Rate / Amount
+HDMI cable                  3 x 7,236.70  21,710.10
+Printer toner               5 x 8,035.14  40,175.70
+Net amount: 61,885.80 PKR
+Tax: 3,094.29 PKR
+Amount Due: 64,980.09 PKR

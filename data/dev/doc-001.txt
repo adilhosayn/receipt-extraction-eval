@@ -1,0 +1,13 @@
+Clifton Pharmacy
+TAX INVOICE
+Invoice No: RCPT3262
+Date: 2025-01-07
+--------------------------------
+Notebook                    5 x 7,843.39  39,216.95
+HDMI cable                  2 x 7,980.36  15,960.72
+Coffee beans 1kg            1 x 7,758.00  7,758.00
+Printer toner               1 x 4,196.72  4,196.72
+--------------------------------
+Subtotal: PKR 67,132.39
+Sales Tax (13%): PKR 8,727.21
+Total: PKR 75,859.60

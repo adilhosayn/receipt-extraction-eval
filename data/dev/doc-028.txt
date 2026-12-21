@@ -1,0 +1,7 @@
+Invoice INV/41864 | Hilltop Bakers
+Issued: 31.05.2026
+Coffee beans 1kg            1 x 10.97  10.97
+Chicken karahi              5 x 28.61  143.05
+Subtotal ............ 154.02
+VAT/GST ............. 27.72
+TOTAL DUE ........... $ 181.74

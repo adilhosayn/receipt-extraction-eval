@@ -1,0 +1,9 @@
+Lahore Print House
+lnvoice N0: RCPT-70937
+Date: 2026-11-09
+Notebook                    2 x 168.3O  336.60
+Stapler                     2 x 3,384.01  6,768.02
+Cake 2lb                    4 x 2,805.51  11,222.04
+Subtota1: 18,326.66
+Tax: 3,115.53
+T0TAL: PKR 21,442.19

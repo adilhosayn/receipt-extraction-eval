@@ -1,0 +1,11 @@
+Clifton Pharmacy
+TAX INVOICE
+Invoice No: INV-62316
+Date: 2026-06-29
+--------------------------------
+Paracetamol 500mg           2 x 8,930.17  17,860.34
+Chicken karahi              1 x 6,993.39  6,993.39
+--------------------------------
+Subtotal: PKR 24,853.73
+Sales Tax (16%): PKR 3,976.60
+Total: PKR 28,830.33

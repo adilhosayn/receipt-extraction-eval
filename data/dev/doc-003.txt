@@ -1,0 +1,11 @@
+Acme Cloud Services
+TAX INVOICE
+Invoice No: INV-96069
+Date: 2026-04-17
+--------------------------------
+Cloud hosting (monthly)     4 x 2,850.40  11,401.60
+Desk lamp                   1 x 6,395.82  6,395.82
+--------------------------------
+Subtotal: Rs 17,797.42
+Sales Tax (0%): Rs 0.00
+Total: Rs 17,797.42

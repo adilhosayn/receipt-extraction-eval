@@ -1,0 +1,9 @@
+Invoice INV40444 | Indus Hardware Co
+Issued: 03.04.2025
+USB-C cable                 2 x 2,938.22  5,876.44
+Cake 2lb                    5 x 7,066.81  35,334.05
+Screen repair               2 x 8,347.67  16,695.34
+Printer toner               1 x 7,880.02  7,880.02
+Subtotal ............ 65785.85
+VAT/GST ............. 11841.45
+TOTAL DUE ........... Rs 77627.30

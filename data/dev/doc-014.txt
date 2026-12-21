@@ -1,0 +1,10 @@
+INVOICE
+From: Northwind Stationers
+Bill To: Demo Customer, Islamabad
+Invoice Number INV-49816    Invoice Date 05-Jun-2025
+Description / Qty / Rate / Amount
+Notebook                    5 x 2,086.92  10,434.60
+Notebook                    1 x 7,995.19  7,995.19
+Net amount: 18,429.79 PKR
+Tax: 2,395.87 PKR
+Amount Due: 20,825.66 PKR

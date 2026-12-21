@@ -1,0 +1,10 @@
+Ravi Electronics
+lnvoice N0: BILL41383
+Date: 2025-08-09
+Cloud hosting (monthly)     2 x 5,577.14  11,154.28
+Desk lamp                   4 x 1,148.43  4,593.72
+Stapler                     5 x 646.27  3,231.35
+Desk lamp                   2 x 3,531.85  7,O63.70
+Subtota1: 26,043.05
+Tax: 1,302.15
+T0TAL: Rs. 27,345.20

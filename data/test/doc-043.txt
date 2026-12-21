@@ -1,0 +1,10 @@
+INVOICE #RCPT-51136
+Acme Cloud Services
+Date of issue: 31/10/2025   Due date: 30/11/2025
+Keyboard                    5 x 484.47  2,422.35
+Stapler                     5 x 1,303.46  6,517.30
+Printer toner               3 x 3,276.82  9,830.46
+Subtotal PKR18,770.11
+Tax PKR3,190.92
+Total PKR21,961.03
+Previous balance PKR2,196.33

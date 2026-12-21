@@ -1,0 +1,11 @@
+INVOICE
+From: Lahore Print House
+Bill To: Demo Customer, Islamabad
+Invoice Number SI/13980    Invoice Date 20-Jan-2025
+Description / Qty / Rate / Amount
+Notebook                    4 x 107.00  428.00
+Cake 2lb                    5 x 112.40  562.00
+Keyboard                    2 x 13.66  27.32
+Net amount: 1,017.32 USD
+Tax: 50.87 USD
+Amount Due: 1,068.19 USD

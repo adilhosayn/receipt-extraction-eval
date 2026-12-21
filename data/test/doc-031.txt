@@ -1,0 +1,12 @@
+Clifton Pharmacy
+Ref: INV-74742
+Invoice date: Feb 25, 2026
+Payment terms: 15 days
+Naan                        4 x 7.89  31.56
+Chicken karahi              3 x 114.55  343.65
+Chicken karahi              1 x 67.06  67.06
+Coffee beans 1kg            1 x 57.19  57.19
+A4 paper ream               5 x 14.82  74.10
+Amount (excl. tax): USD 573.56
+Tax @ 17%: USD 97.51
+Total payable: USD 671.07

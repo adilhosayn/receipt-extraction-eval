@@ -1,0 +1,10 @@
+Invoice RCPT/78103 | Gulberg Tech Repairs
+Issued: 18.03.2026
+Notebook                    4 x 3,513.22  14,052.88
+HDMI cable                  1 x 5,946.93  5,946.93
+HDMI cable                  1 x 8,476.40  8,476.40
+Cloud hosting (monthly)     1 x 4,931.08  4,931.08
+Stapler                     4 x 2,325.98  9,303.92
+Subtotal ............ 42711.21
+VAT/GST ............. 6833.79
+TOTAL DUE ........... Rs 49545.00

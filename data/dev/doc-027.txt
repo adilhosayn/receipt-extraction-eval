@@ -1,0 +1,8 @@
+Invoice RCPT/21847 | Saffron Kitchen
+Issued: 24.03.2026
+Printer toner               1 x 79.21  79.21
+Desk lamp                   2 x 96.49  192.98
+Stapler                     2 x 45.14  90.28
+Subtotal ............ 362.47
+VAT/GST ............. 65.24
+TOTAL DUE ........... USD 427.71

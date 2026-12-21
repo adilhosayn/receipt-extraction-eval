@@ -1,0 +1,10 @@
+INVOICE #SI/46559
+Saffron Kitchen
+Date of issue: 13/03/2025   Due date: 12/04/2025
+Screen repair               5 x 81.66  408.30
+Cloud hosting (monthly)     4 x 27.38  109.52
+HDMI cable                  3 x 25.94  77.82
+Subtotal $595.64
+Tax $101.26
+Total $696.90
+Previous balance $2,912.76

@@ -1,0 +1,7 @@
+Ravi Electronics
+lnvoice N0: INV93221
+Date: 2026-07-09
+Notebook                    3 x 2,453.75  7,361.25
+Subtota1: 7,361.25
+Tax: 0.00
+T0TAL: Rs. 7,361.25

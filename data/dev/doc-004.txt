@@ -1,0 +1,11 @@
+Margalla Cafe
+TAX INVOICE
+Invoice No: INV/60376
+Date: 2025-07-26
+--------------------------------
+Coffee beans 1kg            5 x 210.09  1,050.45
+USB-C cable                 4 x 7,134.31  28,537.24
+--------------------------------
+Subtotal: Rs. 29,587.69
+Sales Tax (13%): Rs. 3,846.40
+Total: Rs. 33,434.09

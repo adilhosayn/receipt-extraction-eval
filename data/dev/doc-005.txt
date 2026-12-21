@@ -1,0 +1,11 @@
+Northwind Stationers
+TAX INVOICE
+Invoice No: SI-26712
+Date: 2026-03-16
+--------------------------------
+Keyboard                    3 x 6,836.05  20,508.15
+Mint lemonade               3 x 4,861.65  14,584.95
+--------------------------------
+Subtotal: Rs 35,093.10
+Sales Tax (0%): Rs 0.00
+Total: Rs 35,093.10

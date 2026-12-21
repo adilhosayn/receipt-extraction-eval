@@ -1,0 +1,10 @@
+INVOICE #INV/11738
+Karachi Office Supplies
+Date of issue: 02/12/2025   Due date: 01/01/2026
+Printer toner               5 x 7,202.97  36,014.85
+HDMI cable                  5 x 3,862.02  19,310.10
+Screen repair               5 x 6,410.76  32,053.80
+Subtotal Rs.87,378.75
+Tax Rs.0.00
+Total Rs.87,378.75
+Previous balance Rs.2,589.98

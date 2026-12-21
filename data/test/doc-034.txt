@@ -1,0 +1,9 @@
+Indus Hardware Co
+Ref: RCPT71982
+Invoice date: Aug 19, 2026
+Payment terms: 15 days
+Stapler                     1 x 1,959.50  1,959.50
+Keyboard                    1 x 2,053.31  2,053.31
+Amount (excl. tax): Rs 4,012.81
+Tax @ 18%: Rs 722.31
+Total payable: Rs 4,735.12

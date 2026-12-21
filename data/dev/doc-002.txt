@@ -1,0 +1,10 @@
+Blue Pine Traders
+TAX INVOICE
+Invoice No: BILL63647
+Date: 2025-10-06
+--------------------------------
+Notebook                    1 x 8.49  8.49
+--------------------------------
+Subtotal: USD 8.49
+Sales Tax (5%): USD 0.42
+Total: USD 8.91

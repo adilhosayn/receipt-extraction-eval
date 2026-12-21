@@ -1,0 +1,18 @@
+{
+  "documents": 24,
+  "field_accuracy": {
+    "document_type": 1.0,
+    "vendor": 1.0,
+    "invoice_number": 0.75,
+    "date": 1.0,
+    "currency": 1.0,
+    "subtotal": 0.5,
+    "tax": 1.0,
+    "total": 0.75
+  },
+  "micro_field_accuracy": 0.875,
+  "document_exact_match": 0.5,
+  "flagged_for_review": 6,
+  "errors_caught_by_validation": 0.5,
+  "precision_of_auto_accept": 0.6666666666666666
+}

@@ -1,0 +1,9 @@
+INVOICE #SI/34403
+Karachi Office Supplies
+Date of issue: 19/11/2025   Due date: 19/12/2025
+Desk lamp                   4 x 56.70  226.80
+Stapler                     3 x 27.73  83.19
+Subtotal USD309.99
+Tax USD49.60
+Total USD359.59
+Previous balance USD2,886.05

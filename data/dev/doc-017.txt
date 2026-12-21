@@ -1,0 +1,9 @@
+INVOICE
+From: Margalla Cafe
+Bill To: Demo Customer, Islamabad
+Invoice Number SI/19510    Invoice Date 16-Jun-2026
+Description / Qty / Rate / Amount
+Screen repair               2 x 5,498.71  10,997.42
+Net amount: 10,997.42 PKR
+Tax: 1,759.59 PKR
+Amount Due: 12,757.01 PKR

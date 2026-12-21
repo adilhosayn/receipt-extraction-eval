@@ -1,0 +1,10 @@
+Saffron Kitchen
+Ref: INV/98701
+Invoice date: May 17, 2025
+Payment terms: 15 days
+A4 paper ream               5 x 2,929.63  14,648.15
+Naan                        1 x 1,887.34  1,887.34
+Paracetamol 500mg           5 x 844.33  4,221.65
+Amount (excl. tax): PKR 20,757.14
+Tax @ 17%: PKR 3,528.71
+Total payable: PKR 24,285.85

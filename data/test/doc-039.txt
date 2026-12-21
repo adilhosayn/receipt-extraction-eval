@@ -1,0 +1,11 @@
+Blue Pine Traders
+STRN 32-77-7450  Tel 042-6522550
+Receipt No INV-17168
+Date 26-Jul-2025
+Printer toner               1 x 4,419.73  4,419.73
+Items: 1
+Sub-total 4,419.73
+FBR POS fee 1.00
+Tax 0.00
+Total Rs 4,419.73
+Cash 4,469.73

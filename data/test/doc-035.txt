@@ -1,0 +1,9 @@
+Acme Cloud Services
+Ref: RCPT/30789
+Invoice date: Jul 14, 2026
+Payment terms: 15 days
+Stapler                     5 x 34.67  173.35
+Coffee beans 1kg            2 x 96.75  193.50
+Amount (excl. tax): $ 366.85
+Tax @ 17%: $ 62.36
+Total payable: $ 429.21
